@@ -1,0 +1,10 @@
+langgraph
+langchain-core
+langchain-openai
+pydantic
+python-dotenv
+chromadb
+sentence-transformers
+pypdf
+python-docx
+streamlit
